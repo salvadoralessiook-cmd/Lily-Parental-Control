@@ -1,0 +1,11 @@
+{
+  "name": "Lily Control",
+  "short_name": "Lily Control",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f6f8f1",
+  "theme_color": "#4CAF50",
+  "description": "Control parental para Lilypad OS.",
+  "icons": []
+}
